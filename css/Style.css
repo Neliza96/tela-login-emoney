@@ -6,6 +6,7 @@ body {
 
 .container {
   max-width: 380px;
+  margin: auto;
   padding: 32px;
   background: #fff;
   border-radius: 16px;
@@ -15,16 +16,11 @@ body {
 
 #logotipo {
   display: block;
-  width: 60%;
-  margin: 0 auto 20px;
-  padding: 16px;
-  background: #256176;
-  border-radius: 12px;
+  width: 190px;
+  margin: 0 auto 24px;
 }
 
-h1 {
-  color: #1b4757;
-}
+h1 { color: #1b4757; }
 
 h5 {
   font-size: 0.95rem;
@@ -32,13 +28,9 @@ h5 {
   margin-bottom: 24px;
 }
 
-.form-floating {
-  margin-bottom: 12px;
-}
+.form-floating { margin-bottom: 12px; }
 
-.container a {
-  color: #256176 !important;
-}
+.container a { color: #256176 !important; }
 
 .btn {
   background: #256176;
